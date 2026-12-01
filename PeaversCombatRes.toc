@@ -1,4 +1,4 @@
-## Interface: 120001, 120005, 120007, 120100, 120105
+## Interface: 120001, 120005, 120007, 120100, 120105, 120107
 
 ## Title: |cff3abdf7Peavers|rCombatRes
 ## Notes: Tracks the group's shared battle res charges and who can use them
